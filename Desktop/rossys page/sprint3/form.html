@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> 
+  <title>Contacto - Rossy's Page</title>
+  <meta name="description" content="Página de contacto de Rossy" />
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="icon" href="https://res.cloudinary.com/duxi2g38b/image/upload/v1772825819/rr_program2_h6e2dv.png" type="image/x-icon"/>
+</head>
+<body>
+  <header id="header-placeholder"></header>
+
+  <main>
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Ponte en contacto conmigo rellenando el siguiente formulario:</p>
+
+      <form action="#" method="POST">
+        <div class="form-group">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-group">
+          <label for="asunto">Asunto:</label>
+          <input type="text" id="asunto" name="asunto" required />
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+        </div>
+        
+        <div class="form-buttons">
+          <button type="button" onclick="window.history.back();">← Volver</button>
+          <button type="submit">Enviar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer-placeholder"></footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

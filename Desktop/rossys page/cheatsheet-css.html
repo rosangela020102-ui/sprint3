@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guía Completa de CSS | Rossy's Page</title>
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header id="header-placeholder"></header>
+
+  <main style="max-width: 800px; margin: 40px auto; padding: 20px;">
+    <section style="background: var(--bg-card, white); padding: 30px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+      <h2 style="margin-top: 0; color: var(--primary, #333);">Guía Rápida de CSS</h2>
+      <p style="color: var(--grey-dark, #666); margin-bottom: 20px;">Propiedades de diseño, Flexbox y Grid imprescindibles.</p>
+      
+      <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+        <thead>
+          <tr style="border-bottom: 2px solid var(--primary, #333); text-align: left;">
+            <th style="padding: 10px;">Propiedad</th>
+            <th style="padding: 10px;">Uso / Descripción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid var(--grey-light, #eee);">
+            <td style="padding: 10px; font-family: monospace; font-weight: bold;">display: flex;</td>
+            <td style="padding: 10px;">Activa el modelo de caja flexible en el contenedor.</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--grey-light, #eee);">
+            <td style="padding: 10px; font-family: monospace; font-weight: bold;">justify-content;</td>
+            <td style="padding: 10px;">Alinea los elementos a lo largo del eje principal.</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--grey-light, #eee);">
+            <td style="padding: 10px; font-family: monospace; font-weight: bold;">grid-template-columns;</td>
+            <td style="padding: 10px;">Define las columnas de una malla Grid.</td>
+          </tr>
+        </tbody>
+      </table>
+      
+      <div style="margin-top: 30px;">
+        <a href="index.html" style="text-decoration: none; color: var(--secondary, #0066cc); font-weight: bold;">&larr; Volver al Inicio</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer-placeholder"></footer>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
